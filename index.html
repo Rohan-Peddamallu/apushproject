@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Battle of Yorktown - The Decisive Victory</title>
+    <style>
+                @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Source+Sans+Pro:wght@300;400;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        nav {
+            background: #34495e;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav li {
+            margin: 0 1.5rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+            padding: 0.5rem;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        section {
+            margin: 3rem 0;
+            padding: 2rem;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            color: #34495e;
+            font-size: 1.8rem;
+            margin: 2rem 0 1rem 0;
+        }
+
+        .intro-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .intro-section h2 {
+            color: white;
+            border-bottom-color: white;
+        }
+
+        .timeline {
+            position: relative;
+            margin: 2rem 0;
+        }
+        .header h1 {
+            font-family: 'Crimson Text', serif;
+            font-size: 2.5rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .content {
+            padding: 3rem 2rem;
+        }
+        
+        .works-cited {
+            font-family: 'Crimson Text', serif;
+            line-height: 1.8;
+        }
+        
+        .citation {
+            margin-bottom: 1.5rem;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-left: 4px solid #3949ab;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .citation::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #3949ab, #667eea, #3949ab);
+            transform: translateX(-100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .citation:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .citation:hover::before {
+            transform: translateX(0);
+        }
+        
+        .citation-text {
+            font-size: 1rem;
+            color: #2c3e50;
+            text-indent: -2rem;
+            margin-left: 2rem;
+        }
+        
+        .citation-text em {
+            color: #1a237e;
+            font-style: italic;
+        }
+        
+        .source-counter {
+            position: absolute;
+            top: 0.5rem;
+            right: 1rem;
+            background: #3949ab;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 1.5rem;
+            text-align: center;
+            border-top: 1px solid #dee2e6;
+        }
+        
+        .footer p {
+            color: #6c757d;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .citation-count {
+            background: linear-gradient(135deg, #3949ab, #667eea);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            display: inline-block;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: #3498db;
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin: 2rem 0;
+            padding: 1.5rem;
+            background: #f8f9fa;
+            border-radius: 10px;
+            width: 45%;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 55%;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            width: 20px;
+            height: 20px;
+            background: #3498db;
+            border-radius: 50%;
+            transform: translateY(-50%);
+        }
+
+        .timeline-item:nth-child(odd)::before {
+            right: -60px;
+        }
+
+        .timeline-item:nth-child(even)::before {
+            left: -60px;
+        }
+
+        .timeline-date {
+            font-weight: bold;
+            color: #e74c3c;
+            font-size: 1.1rem;
+        }
+
+        .key-figures {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .figure-card {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .figure-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .figure-image {
+            width: 150px;
+            height: 150px;
+            background: #bdc3c7;
+            border-radius: 50%;
+            margin: 0 auto 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: white;
+        }
+
+        .battles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .battle-card {
+            background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+
+        .fun-facts {
+            background: #fff3cd;
+            border: 2px solid #ffeaa7;
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .fun-facts h3 {
+            color: #d68910;
+            margin-top: 0;
+        }
+
+        .fun-facts ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .fun-facts li {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .fun-facts li::before {
+            content: "⚡";
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 1.2rem;
+        }
+
+        .impact-section {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+        }
+
+        .aftermath-section {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+        }
+
+        .image-placeholder, .historical-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(45deg, #bdc3c7, #95a5a6);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            margin: 1rem 0;
+            text-align: center;
+        }
+
+        .historical-image {
+            height: auto;
+            background: none;
+            border: 3px solid #34495e;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .historical-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 7px;
+            display: block;
+        }
+
+        .large-image {
+            height: 400px;
+        }
+
+        .large-image img {
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .portrait-image {
+            width: 200px;
+            height: 250px;
+            margin: 0 auto;
+        }
+
+        .portrait-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-left: 5px solid #f39c12;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .highlight-box::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .highlight-box h3 {
+            color: #f39c12;
+            margin-top: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .highlight-box p {
+            color: rgba(255,255,255,0.95);
+            line-height: 1.7;
+        }
+
+
+
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .timeline::before {
+                left: 30px;
+            }
+            
+            .timeline-item {
+                width: calc(100% - 60px);
+                left: 60px !important;
+            }
+            
+            .timeline-item::before {
+                left: -50px !important;
+            }
+            
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 0.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>The Battle of Yorktown</h1>
+            <p class="subtitle">The Decisive Victory That Won American Independence</p>
+            <p>September 28 - October 19, 1781</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#key-figures">Key Figures</a></li>
+                <li><a href="#battles">Battles & Campaigns</a></li>
+                <li><a href="#aftermath">Aftermath</a></li>
+                <li><a href="#impact">Legacy</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section id="overview" class="intro-section">
+            <h2>Overview</h2>
+            <div class="historical-image large-image">
+                <img src= "image2.jpg" />
+            </div>
+            <p style="text-align: center; font-style: italic; color: rgba(255,255,255,0.8); margin-top: 0.5rem;">
+                "The Surrender of Lord Cornwallis at Yorktown" by John Trumbull (1820) - Now in the U.S. Capitol Rotunda
+            </p>
+            <p>The Battle of Yorktown, fought from September 28 to October 19, 1781, was the decisive engagement of the American Revolutionary War. This siege marked the last major land battle of the war and effectively secured American independence from British rule.</p>
+            
+            <p>The battle was a masterpiece of coordinated strategy between American Continental forces under George Washington and French naval and land forces. The siege culminated in the surrender of British General Charles Cornwallis and his entire army of nearly 8,000 troops, shocking the British government and forcing them to negotiate for peace.</p>
+
+            <div class="highlight-box">
+                <strong>Key Statistics:</strong><br>
+                • Duration: 21 days<br>
+                • American & French Forces: ~17,000 troops<br>
+                • British Forces: ~8,000 troops<br>
+                • British Casualties: 156 killed, 326 wounded<br>
+                • Allied Casualties: 88 killed, 301 wounded
+            </div>
+        </section>
+
+        <section id="timeline">
+            <h2>Timeline of Events</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">August 1781</div>
+                    <h3>Washington's March South</h3>
+                    <p>George Washington receives word that French Admiral de Grasse's fleet will arrive in the Chesapeake Bay. Washington makes the crucial decision to march south from New York to Virginia.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">September 5, 1781</div>
+                    <h3>Battle of the Chesapeake</h3>
+                    <p>French Admiral de Grasse defeats the British fleet under Admiral Graves, securing naval control of the Chesapeake Bay and trapping Cornwallis at Yorktown.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">September 14-26, 1781</div>
+                    <h3>Allied Forces Converge</h3>
+                    <p>Washington's Continental Army and French forces under Rochambeau march from the north, while Lafayette's forces already in Virginia tighten the noose around Yorktown.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">September 28, 1781</div>
+                    <h3>Siege Begins</h3>
+                    <p>Allied forces, totaling nearly 17,000 troops, completely surround Yorktown. The formal siege begins with the digging of approach trenches.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">October 6, 1781</div>
+                    <h3>First Parallel Complete</h3>
+                    <p>Allied forces complete the first siege line (parallel) approximately 600 yards from British fortifications. Artillery bombardment begins in earnest.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">October 9, 1781</div>
+                    <h3>Heavy Bombardment</h3>
+                    <p>Washington personally fires the first shot from the American battery. The bombardment becomes so intense that Cornwallis moves his headquarters underground.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">October 11, 1781</div>
+                    <h3>Second Parallel Begun</h3>
+                    <p>Work begins on the second parallel, bringing Allied artillery to within 300 yards of British lines. Two British redoubts (forts) block completion.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">October 14, 1781</div>
+                    <h3>Assault on Redoubts 9 & 10</h3>
+                    <p>Simultaneous night attacks capture British redoubts 9 and 10. American forces led by Alexander Hamilton take Redoubt 10, while French forces capture Redoubt 9.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">October 16, 1781</div>
+                    <h3>Failed British Counterattack</h3>
+                    <p>Cornwallis launches a desperate sortie to spike Allied guns, but the attack fails. An attempt to evacuate across the York River is thwarted by a storm.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">October 17, 1781</div>
+                    <h3>White Flag Raised</h3>
+                    <p>At 10 AM, a drummer boy appears on the British parapet beating a "parley." Cornwallis requests terms for surrender.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">October 19, 1781</div>
+                    <h3>Formal Surrender</h3>
+                    <p>British forces march out and lay down their arms. The band plays "The World Turned Upside Down." Cornwallis claims illness and sends his deputy to surrender his sword.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="key-figures">
+            <h2>Key Figures</h2>
+            
+            <div class="key-figures">
+                <div class="figure-card">
+                    <div class="portrait-image">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg/400px-Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg" alt="Portrait of George Washington" />
+                    </div>
+                    <h3>George Washington</h3>
+                    <p><strong>Commander-in-Chief, Continental Army</strong></p>
+                    <p>Washington's strategic brilliance shone at Yorktown. His decision to march south from New York, coordinating with French forces, demonstrated masterful leadership. He personally fired the first American shot in the siege and accepted Cornwallis's surrender.</p>
+                </div>
+
+                <div class="figure-card">
+                    <div class="portrait-image">
+                        <img src="rocha.jpg" />
+                    </div>
+                    <h3>Comte de Rochambeau</h3>
+                    <p><strong>Commander, French Expeditionary Force</strong></p>
+                    <p>Jean-Baptiste Donatien de Vimeur led 7,000 French troops in perfect coordination with Washington's forces. His professionalism and tactical expertise were crucial to the siege's success.</p>
+                </div>
+
+                <div class="figure-card">
+                    <div class="portrait-image">
+                        <img src="grasse.jpg" />
+                    </div>
+                    <h3>Admiral de Grasse</h3>
+                    <p><strong>French Naval Commander</strong></p>
+                    <p>François Joseph Paul de Grasse controlled the seas around Yorktown with 28 ships of the line. His victory at the Battle of the Chesapeake made the siege possible by preventing British naval rescue.</p>
+                </div>
+
+                <div class="figure-card">
+                    <div class="portrait-image">
+                        <img src="lafay.jpg" />
+                    </div>
+                    <h3>Marquis de Lafayette</h3>
+                    <p><strong>American General</strong></p>
+                    <p>The young French volunteer had been shadowing Cornwallis across Virginia all summer. His forces helped contain the British at Yorktown until Washington arrived with the main army.</p>
+                </div>
+
+                <div class="figure-card">
+                    <div class="portrait-image">
+                        <img src="wallis.jpg" />
+                    </div>
+                    <h3>Lord Cornwallis</h3>
+                    <p><strong>British Commander</strong></p>
+                    <p>Charles Cornwallis, despite his ultimate defeat, was considered one of Britain's ablest generals. His southern campaign had been largely successful until he became trapped at Yorktown.</p>
+                </div>
+
+                <div class="figure-card">
+                    <div class="portrait-image">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Alexander_Hamilton_portrait_by_John_Trumbull_1806.jpg/400px-Alexander_Hamilton_portrait_by_John_Trumbull_1806.jpg" alt="Portrait of Alexander Hamilton" />
+                    </div>
+                    <h3>Alexander Hamilton</h3>
+                    <p><strong>American Colonel</strong></p>
+                    <p>Washington's former aide-de-camp led the assault on British Redoubt 10. This was one of Hamilton's few combat commands during the war, and he executed it flawlessly.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="battles">
+            <h2>Key Battles & Campaigns</h2>
+            
+            <div class="battles-grid">
+                <div class="battle-card">
+                    <h3>🌊 Battle of the Chesapeake</h3>
+                    <p><strong>September 5, 1781</strong></p>
+                    <p>This naval battle was perhaps more decisive than Yorktown itself. Admiral de Grasse's French fleet defeated British Admiral Graves, giving the French control of the Chesapeake Bay and cutting off Cornwallis's escape route by sea.</p>
+                    <div class="historical-image">
+                        <img src="chesa.jpg" />
+                    </div>
+                </div>
+
+                <div class="battle-card">
+                    <h3>🏰 Assault on Redoubt 10</h3>
+                    <p><strong>October 14, 1781</strong></p>
+                    <p>Alexander Hamilton led 400 American troops in a night assault on this key British fortification. Using only bayonets to maintain surprise, they captured the redoubt in just 10 minutes with minimal casualties.</p>
+                    <div class="historical-image">
+                        <img src="10.jpg" />
+                    </div>
+                </div>
+
+                <div class="battle-card">
+                    <h3>🇫🇷 Capture of Redoubt 9</h3>
+                    <p><strong>October 14, 1781</strong></p>
+                    <p>Simultaneously with Hamilton's attack, French forces under Colonel Guillaume de Deux-Ponts stormed Redoubt 9. Though they faced stiffer resistance, they succeeded in capturing this crucial position.</p>
+                    <div class="historical-image">
+                        <img src="9.jpg" />
+                    </div>
+                </div>
+
+                <div class="battle-card">
+                    <h3>💥 The Great Bombardment</h3>
+                    <p><strong>October 9-17, 1781</strong></p>
+                    <p>For over a week, Allied artillery pounded British positions with devastating effect. Over 100 cannons fired continuously, destroying British defenses and demoralizing the garrison.</p>
+                    <div class="historical-image">
+                        <img src="battle.jpg" />
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <h3>🎯 Strategic Importance</h3>
+                <p>The Yorktown campaign was the culmination of years of strategic planning. It represented the first time American, French land forces, and French naval forces all worked in perfect coordination. This international cooperation was key to victory and demonstrated America's growing diplomatic success.</p>
+            </div>
+        </section>
+
+        <section class="fun-facts">
+            <h3>🎉 Fun Facts About Yorktown</h3>
+            <ul>
+                <li>The British band played "The World Turned Upside Down" during the surrender ceremony - how fitting!</li>
+                <li>Cornwallis claimed to be ill and didn't attend his own surrender ceremony, sending his deputy instead.</li>
+                <li>George Washington wouldn't accept Cornwallis's sword from a subordinate, so he had his own deputy, Benjamin Lincoln, handle the ceremony.</li>
+                <li>The siege trenches were dug in a zigzag pattern to protect workers from enemy fire - some are still visible today!</li>
+                <li>Alexander Hamilton had to beg Washington for a combat command at Yorktown, as he was tired of being stuck behind a desk.</li>
+                <li>The French fleet that made victory possible had sailed all the way from the Caribbean specifically for this operation.</li>
+                <li>Yorktown was the last major battle where George Washington personally commanded troops in the field.</li>
+                <li>The American artillery was so accurate that one cannonball reportedly landed on Cornwallis's dinner table!</li>
+                <li>Benedict Arnold, the famous traitor, was actually with the British fleet trying to help Cornwallis escape.</li>
+                <li>The victory at Yorktown was so complete that it convinced the British Parliament to end the war rather than send more troops.</li>
+            </ul>
+        </section>
+
+        <section id="aftermath" class="aftermath-section">
+            <h2>Immediate Aftermath</h2>
+            
+            <div class="two-column">
+                <div>
+                    <h3>British Reaction</h3>
+                    <p>News of Cornwallis's surrender reached London in November 1781, causing political chaos. Prime Minister Lord North reportedly exclaimed "Oh God! It is all over!" when he heard the news. The defeat effectively ended British hopes of maintaining control over their American colonies.</p>
+
+                    <p>Parliament voted to end offensive operations in America, and peace negotiations began in earnest. The British government fell, and new leadership sought to end the costly war.</p>
+
+                    <div class="historical-image"><img src="parli.jpg"></div>
+                </div>
+
+                <div>
+                    <h3>American Celebration</h3>
+                    <p>Throughout the colonies, news of victory sparked massive celebrations. Church bells rang, cannons fired in salute, and communities held thanksgiving services. However, Washington warned against overconfidence, as British forces still occupied New York and other key positions.</p>
+
+                    <p>The Continental Congress struggled to pay and supply the army even after victory, highlighting the new nation's financial challenges that would persist into peacetime.</p>
+
+                    <div class="historical-image"><img src="happy.avif"></div>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <h3>⚖️ Terms of Surrender</h3>
+                <p>The Articles of Capitulation were remarkably generous considering British treatment of American prisoners throughout the war. Cornwallis's army became prisoners of war, but officers were allowed to return to England on parole. The surrender included all British forces in Virginia and the powerful British fleet anchored at Yorktown.</p>
+            </div>
+        </section>
+
+        <section id="impact" class="impact-section">
+            <h2>Impact on Future Generations</h2>
+            
+            <h3>🌍 Global Implications</h3>
+            <p>The victory at Yorktown had far-reaching consequences beyond American independence. It demonstrated that European colonial powers could be defeated by determined colonial populations, inspiring independence movements worldwide for centuries to come.</p>
+
+            <div class="two-column">
+                <div>
+                    <h3>🏛️ Constitutional Legacy</h3>
+                    <p>The cooperation required for Yorktown's success highlighted the need for stronger central government, contributing to the eventual replacement of the Articles of Confederation with the Constitution. The military experience of leaders like Washington and Hamilton proved invaluable in founding the new republic.</p>
+
+                    <h3>🤝 Franco-American Relations</h3>
+                    <p>The successful partnership at Yorktown established a long-lasting alliance between France and America. This relationship would prove crucial during America's early years and would influence foreign policy for generations.</p>
+                </div>
+
+                <div>
+                    <h3>⚔️ Military Innovation</h3>
+                    <p>The siege tactics and international cooperation displayed at Yorktown became a model studied by military academies worldwide. The combination of land and naval forces in coordinated operations became a standard military doctrine.</p>
+
+                    <h3>🗽 Symbol of Liberty</h3>
+                    <p>Yorktown became a powerful symbol of successful resistance to tyranny, inspiring democratic movements throughout the 18th and 19th centuries, from the French Revolution to Latin American independence movements.</p>
+                </div>
+            </div>
+
+            <div class="historical-image">
+<img src="monu.jpg">            </div>
+
+            <div class="highlight-box">
+                <h3>📚 Educational Impact</h3>
+                <p>The Battle of Yorktown is still taught in schools worldwide as an example of successful strategic planning, international cooperation, and the power of perseverance. It demonstrates how smaller forces can defeat larger ones through superior strategy and coordination.</p>
+            </div>
+
+            <h3>🎖️ Honoring the Heroes</h3>
+            <p>Many streets, towns, and monuments across America bear the names of Yorktown's heroes. The Yorktown Battlefield is preserved as a National Historical Park, allowing visitors to walk the same ground where American independence was secured. Annual reenactments help keep the memory alive for new generations.</p>
+
+            <p>The principles of liberty, self-determination, and international cooperation that triumphed at Yorktown continue to inspire people fighting for freedom around the world today. The battle's legacy reminds us that even the most powerful empires can be defeated when people unite for a just cause.</p>
+        </section>
+    </div>
+    <div class="container">
+        <div class="header">
+            <h1>Works Cited</h1>
+            <p>Battle of Yorktown Research Sources</p>
+        </div>
+        
+        <div class="content">
+            <div class="works-cited">
+                <div class="citation">
+                    <div class="source-counter">1</div>
+                    <div class="citation-text">
+                        "Battle of Yorktown - Definition, Who Won & Importance | HISTORY." <em>History.com</em>, A&E Television Networks, https://www.history.com/articles/siege-of-yorktown. Accessed 23 May 2025.
+                    </div>
+                </div>
+                
+                <div class="citation">
+                    <div class="source-counter">2</div>
+                    <div class="citation-text">
+                        "Battle of Yorktown in the American Revolution." <em>American Battlefield Trust</em>, https://www.battlefields.org/learn/revolutionary-war/battles/yorktown. Accessed 23 May 2025.
+                    </div>
+                </div>
+                
+                <div class="citation">
+                    <div class="source-counter">3</div>
+                    <div class="citation-text">
+                        Cornwallis, Lord. "Surrender of the British General Cornwallis to the Americans, October 19, 1781." <em>Gilder Lehrman Institute of American History</em>, https://www.gilderlehrman.org/history-resources/spotlight-primary-source/surrender-british-general-cornwallis-americans-october. Accessed 23 May 2025.
+                    </div>
+                </div>
+                
+                <div class="citation">
+                    <div class="source-counter">4</div>
+                    <div class="citation-text">
+                        The Editors of Encyclopaedia Britannica. "Siege of Yorktown." <em>Encyclopedia Britannica</em>, 5 May 2025, https://www.britannica.com/event/Siege-of-Yorktown. Accessed 21 May 2025.
+                    </div>
+                </div>
+                
+                <div class="citation">
+                    <div class="source-counter">5</div>
+                    <div class="citation-text">
+                        Philbrick, Nathaniel. "The Battle That Led to Victory at Yorktown: Largely Overlooked in Histories of the Revolution, the Battle of the Chesapeake Is in Fact One of the Most Important Naval Engagements in History, Leading to the American Victory at Yorktown." <em>American Heritage</em>, vol. 64, no. 5, Fall 2019. <em>Gale In Context: U.S. History</em>, link.gale.com/apps/doc/A617619551/UHIC?u=fran44299&sid=bookmark-UHIC&xid=2fc699f8. Accessed 26 May 2025.
+                    </div>
+                </div>
+                
+                <div class="citation">
+                    <div class="source-counter">6</div>
+                    <div class="citation-text">
+                        Trumbull, John. "Yorktown Campaign | George Washington's Mount Vernon." <em>Mount Vernon</em>, https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/yorktown-campaign. Accessed 23 May 2025.
+                    </div>
+                </div>
+                
+                <div class="citation">
+                    <div class="source-counter">7</div>
+                    <div class="citation-text">
+                        Tucker, Spencer C. "Yorktown, Battle of." <em>Encyclopedia of the New American Nation</em>, edited by Paul Finkelman, vol. 3, Charles Scribner's Sons, 2006, pp. 404–406. <em>Gale In Context: U.S. History</em>, link.gale.com/apps/doc/CX3446700707/UHIC?u=fran44299&sid=bookmark-UHIC&xid=985e1ff7. Accessed 23 May 2025.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
